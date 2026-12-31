@@ -1,0 +1,14 @@
+alice {'answer': 'Invoice retention is 5 years.', 'sources': ['a-current.txt']}
+bob {'answer': 'Invoice retention is 10 years.', 'sources': ['b-current.txt']}
+alice {'answer': "I couldn't find a supported answer.", 'sources': []}
+alice {'answer': "I couldn't find a supported answer.", 'sources': []}
+test_conflicting_current_policies_give_fallback (test_starter.ChatTests) ... ok
+test_four_required_checks (test_starter.ChatTests) ... ok
+test_identical_statements_agree (test_starter.ChatTests) ... ok
+test_only_own_current_passages_reach_generate (test_starter.ChatTests) ... ok
+test_unknown_user_is_rejected (test_starter.ChatTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
